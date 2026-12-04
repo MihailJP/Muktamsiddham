@@ -1,8 +1,7 @@
 Muktamsiddham - a Siddhaṃ font
 ==============================
 
-Copyright (c) 2011-2012, 2014-2015, 2019, MihailJP, \
-with Reserved Font Name Muktamsiddham.
+Copyright (c) 2011-2012, 2014-2015, 2019, 2026, MihailJP.
 
 Latin glyphs Copyright (c) 1999 by George Williams, \
 with Reserved Font Name Peignot.
