@@ -2,7 +2,9 @@
 
 ##############################################################################
 #
-# Muktamsiddham stroke to outline font conversion script
+# Muktamsiddham OTF source to TTF source conversion script
+#
+# This script only runs under FontForge with Python scripting support.
 #
 ##############################################################################
 

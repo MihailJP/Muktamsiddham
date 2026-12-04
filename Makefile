@@ -2,9 +2,8 @@
 
 FONTS=Muktamsiddham.otf MuktamsiddhamT.ttf
 DOCUMENTS=license.txt README.md ChangeLog NEWS
-SOURCE=Muktamsiddham.sfd LatinGlyphs.sfd outlines.py truetype.py Makefile
+SOURCE=Muktamsiddham.sfd LatinGlyphs.sfd outlines.py output.py truetype.py Makefile
 PKGS=Muktamsiddham.tar.xz Muktamsiddham-source.tar.xz
-FFCMD=for i in $?;do fontforge -lang=ff -c "Open(\"$$i\");Generate(\"$@\");Close()";done
 PKGCMD=rm -rf $*; mkdir $*; cp $^ $*
 
 
@@ -12,15 +11,15 @@ PKGCMD=rm -rf $*; mkdir $*; cp $^ $*
 all: ${FONTS}
 
 Outlines.sfd: Muktamsiddham.sfd LatinGlyphs.sfd
-	fontforge -script ./outlines.py
+	./outlines.py
 
 OutlinesTT.sfd: Outlines.sfd
-	fontforge -script ./truetype.py
+	./truetype.py
 
 Muktamsiddham.otf: Outlines.sfd
-	${FFCMD}
+	./output.py $@ $<
 MuktamsiddhamT.ttf: OutlinesTT.sfd
-	${FFCMD}
+	./output.py $@ $<
 
 
 .SUFFIXES: .tar.xz .tar.gz .tar.bz2 .zip
