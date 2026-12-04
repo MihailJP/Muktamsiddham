@@ -1,15 +1,11 @@
 # Makefile for Muktamsiddham font
 
-FONTS=Muktamsiddham.otf MuktamsiddhamT.ttf MuktamsiddhamG.ttf
+FONTS=Muktamsiddham.otf MuktamsiddhamT.ttf
 DOCUMENTS=license.txt README.md ChangeLog NEWS
-SOURCE=Muktamsiddham.sfd LatinGlyphs.sfd outlines.py truetype.py Muktamsiddham.gdl Makefile
+SOURCE=Muktamsiddham.sfd LatinGlyphs.sfd outlines.py truetype.py Makefile
 PKGS=Muktamsiddham.tar.xz Muktamsiddham-source.tar.xz
 FFCMD=for i in $?;do fontforge -lang=ff -c "Open(\"$$i\");Generate(\"$@\");Close()";done
 PKGCMD=rm -rf $*; mkdir $*; cp $^ $*
-
-# Path to Graphite compiler
-
-GRCOMPILER=grcompiler
 
 
 .PHONY: all
@@ -25,9 +21,6 @@ Muktamsiddham.otf: Outlines.sfd
 	${FFCMD}
 MuktamsiddhamT.ttf: OutlinesTT.sfd
 	${FFCMD}
-
-MuktamsiddhamG.ttf: MuktamsiddhamT.ttf Muktamsiddham.gdl
-	${GRCOMPILER} $^ $@ "MuktamsiddhamG"
 
 
 .SUFFIXES: .tar.xz .tar.gz .tar.bz2 .zip
@@ -58,6 +51,6 @@ ChangeLog: .git # GIT
 .PHONY: clean
 clean:
 	-rm -f Outlines.sfd OutlinesTT.sfd \
-	gdlerr.txt '$$_temp.gdl' ${FONTS} ChangeLog
+	${FONTS} ChangeLog
 	-rm -rf ${PKGS} ${PKGS:.tar.xz=} ${PKGS:.tar.xz=.tar.bz2} \
 	${PKGS:.tar.xz=.tar.gz} ${PKGS:.tar.xz=.zip}
