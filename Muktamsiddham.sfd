@@ -24,25 +24,25 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1403457195
-ModificationTime: 1796444926
+ModificationTime: 1796445725
 PfmFamily: 17
 TTFWeight: 500
 TTFWidth: 5
-LineGap: 90
+LineGap: 0
 VLineGap: 0
-OS2TypoAscent: 0
-OS2TypoAOffset: 1
-OS2TypoDescent: 0
-OS2TypoDOffset: 1
-OS2TypoLinegap: 90
+OS2TypoAscent: 800
+OS2TypoAOffset: 0
+OS2TypoDescent: 200
+OS2TypoDOffset: 0
+OS2TypoLinegap: 0
 OS2WinAscent: 200
 OS2WinAOffset: 1
 OS2WinDescent: 200
 OS2WinDOffset: 1
-HheadAscent: 0
-HheadAOffset: 1
-HheadDescent: 0
-HheadDOffset: 1
+HheadAscent: 800
+HheadAOffset: 0
+HheadDescent: 200
+HheadDOffset: 0
 OS2Vendor: 'PfEd'
 Lookup: 2 0 0 "RRT oT auT Decomposition" { "RRT oT auT Decomposition-1"  } ['psts' ('sidd' <'dflt' > ) ]
 Lookup: 4 0 0 "kSa" { "kSa-1"  } ['akhn' ('sidd' <'dflt' > ) ]
