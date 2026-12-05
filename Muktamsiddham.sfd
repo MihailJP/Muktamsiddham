@@ -2906,6 +2906,7 @@ StartChar: candra
 Encoding: 84 59717 84
 Width: 0
 VWidth: 0
+GlyphClass: 4
 Flags: W
 AnchorPoint: "bindumark" -475 740 basemark 0
 AnchorPoint: "bindumark" -475 570 mark 0
@@ -2924,6 +2925,7 @@ StartChar: candraoT
 Encoding: 85 59721 85
 Width: 0
 VWidth: 0
+GlyphClass: 4
 Flags: W
 LayerCount: 2
 Fore
