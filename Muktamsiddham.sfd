@@ -24,7 +24,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1403457195
-ModificationTime: 1796444605
+ModificationTime: 1796444926
 PfmFamily: 17
 TTFWeight: 500
 TTFWidth: 5
@@ -2264,8 +2264,9 @@ VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 15 71100 N 1 0 0 1 893 84 2
 Refer: 12 71052 N 1 0 0 1 0 0 2
+Refer: 84 59717 N 1 0 0 1 893 84 2
+Refer: 14 71101 N 1 0 0 1 653 84 2
 EndChar
 
 StartChar: avagrAha
@@ -39135,8 +39136,8 @@ AnchorPoint: "virama" 400 -120 basechar 0
 AnchorPoint: "ukaara" 315 0 basechar 0
 LayerCount: 2
 Fore
+Refer: 38 71075 N 1 0 0 1 0 0 2
 Refer: 880 71104 S 1 0 0 1 650 -450 2
-Refer: 120 -1 N 1 0 0 1 0 0 2
 EndChar
 
 StartChar: ba_nukta.0001
@@ -39220,8 +39221,8 @@ AnchorPoint: "ukaara" 294 333 basechar 0
 AnchorPoint: "aakaara" 408 594 basechar 0
 LayerCount: 2
 Fore
+Refer: 43 71080 N 1 0 0 1 0 0 2
 Refer: 880 71104 S 1 0 0 1 490 -120 2
-Refer: 125 -1 N 1 0 0 1 0 0 2
 EndChar
 
 StartChar: la_nukta.0001
@@ -39237,8 +39238,8 @@ AnchorPoint: "ukaara" 572 282 basechar 0
 AnchorPoint: "aakaara" 678 594 basechar 0
 LayerCount: 2
 Fore
+Refer: 44 71081 N 1 0 0 1 0 0 2
 Refer: 880 71104 S 1 0 0 1 640 -120 2
-Refer: 126 -1 N 1 0 0 1 0 0 2
 EndChar
 
 StartChar: va_nukta.0001
