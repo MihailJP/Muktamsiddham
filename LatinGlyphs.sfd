@@ -21,7 +21,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1403968107
-ModificationTime: 1796439838
+ModificationTime: 1796806229
 PfmFamily: 17
 TTFWeight: 500
 TTFWidth: 5
@@ -67,14 +67,14 @@ KernClass2: 12 8 "Latin kernings-1"
  87 u umacron udieresis ubreve ugrave uacute ucircumflex uring uhungarumlaut uogonek utilde
  0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -22 {} 0 {} 0 {} -18 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -24 {} 0 {} -67 {} 0 {} 0 {} -80 {} 0 {} 0 {} -24 {} 0 {} 0 {} 0 {} 0 {} -83 {} -71 {} -29 {} -77 {} -71 {} 0 {} -77 {} 0 {} -33 {} 0 {} 0 {} -12 {} 0 {} 0 {} 0 {} 0 {} -109 {} -12 {} 0 {} -74 {} 0 {} 0 {} 0 {} 0 {} -81 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -130 {} -18 {} 0 {} -56 {} 0 {} 0 {} 0 {} 0 {} -70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -118 {} -62 {} 0 {} -109 {} 0 {} 0 {} -59 {} 0 {} -68 {} 0 {} 0 {} -14 {} 0 {} 0 {} 0 {}
 LangName: 1033
-Encoding: Original
+Encoding: Custom
 UnicodeInterp: none
 NameList: Adobe Glyph List
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 1
 WinInfo: 0 16 8
-BeginChars: 416 416
+BeginChars: 417 417
 
 StartChar: space
 Encoding: 0 32 0
@@ -9731,6 +9731,52 @@ HStem: 267 68<0 722>
 LayerCount: 2
 Fore
 Refer: 140 95 N 1 0 0 1 0 416 2
+EndChar
+
+StartChar: uni20B9
+Encoding: 416 8377 416
+Width: 549
+Flags: W
+HStem: 0 21G<320 378> 0 21G<320 378> 297 51<195 251.13> 432 68<49 305 403.968 534> 582 68<49 269.185 367 534>
+VStem: 305 100<394.509 432 500 545.125>
+LayerCount: 2
+Fore
+SplineSet
+49 630 m 2xbc
+ 49 652 71 650 76 650 c 2
+ 507 650 l 2
+ 514 650 534 646 534 630 c 2
+ 534 602 l 2
+ 534 580 512 582 507 582 c 2
+ 367 582 l 1
+ 389 560 403 533 408 500 c 1
+ 507 500 l 2
+ 518 500 534 496 534 480 c 2
+ 534 452 l 2
+ 534 430 512 432 507 432 c 2
+ 405 432 l 1
+ 384 346 297 298 211 298 c 0
+ 202 298 198 297 195 297 c 1
+ 197 294 199 293 200 291 c 2
+ 396 33 l 2
+ 411 13 382 0 374 0 c 2
+ 327 0 l 2
+ 313 0 301 3 293 13 c 2
+ 57 315 l 2
+ 51 322 49 327 50 333 c 0
+ 52 351 74 349 85 348 c 0
+ 107 344 136 347 176 348 c 0
+ 241 350 290 384 305 432 c 1
+ 76 432 l 2
+ 65 432 49 436 49 452 c 2
+ 49 480 l 2
+ 49 502 71 500 76 500 c 2
+ 306 500 l 1
+ 296 538 270 566 236 582 c 1
+ 76 582 l 2
+ 65 582 49 586 49 602 c 2
+ 49 630 l 2xbc
+EndSplineSet
 EndChar
 EndChars
 EndSplineFont
