@@ -1,3 +1,31 @@
+2026-12-09: Version 3.000 release.
+
+	* eT と aiT を OpenType 用に転用 (#7)
+	* ラテン文字の一部でアクセント記号が消えていたのを修正
+	* MuktamsiddhamG を廃止
+	  SIL はフォントから Graphite テーブルを削除しているのを見る限り
+	  Graphite はもはや用済みであると考えているようである
+	* "Muktamsiddham" は Reserved Font Name ではなくなった。
+	* 旧式の Mac 名（Classic Mac で使用されていた）と冗長な FFTM テーブルを削除
+	* ネストした参照を平坦化
+	* NBSP の幅を修正（普通のスペースに合わせる）
+	* Soft hyphen を削除
+	* メタデータをアップデート
+	* ルピー記号 (U+20B9 INDIAN RUPEE SIGN) を追加
+
+	* Repurpose eT and aiT for OpenType lookup (#7)
+	* Fix missing accents in Latin glyphs
+	* Drop MuktamsiddhamG
+	  Seeing Graphite tables being removed from SIL fonts,
+	  they seem thinking those obsolete.
+	* "Muktamsiddham" is no longer a Reserved Font Name
+	* Drop obsolete Mac names (used in Classic Mac) and redundant FFTM table
+	* Flatten nested references
+	* Fix width of NBSP (so that it matches with an ordinary space)
+	* Delete SHY (soft hyphen)
+	* Update metadata
+	* Add U+20B9 INDIAN RUPEE SIGN
+
 2024-02-19: Version 2.0.1 release.
 
 	* 母音記号の i のバグを修正した (#5)。
